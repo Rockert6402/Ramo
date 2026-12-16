@@ -1,0 +1,11 @@
+:root {
+  color-scheme: dark;
+  --bg: #050307;
+  --ink: #f6e9f0;
+  --pink: #ff6fa3;
+  --green: #5dffb0;
+  --dim: #9a8792;
+  --btn-bg: #1b1219cc;
+  --btn-border: #ffffff2a;
+  --font: "Inter Tight", system-ui, sans-serif;
+}

@@ -1,0 +1,13 @@
+/* Fuente incluida en el proyecto (no depende de Google Fonts) */
+@font-face {
+  font-family: "Inter Tight";
+  font-weight: 400;
+  font-display: swap;
+  src: url("../assets/fonts/inter-tight-latin-400-normal.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Inter Tight";
+  font-weight: 600;
+  font-display: swap;
+  src: url("../assets/fonts/inter-tight-latin-600-normal.woff2") format("woff2");
+}

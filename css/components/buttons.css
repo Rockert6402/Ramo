@@ -1,0 +1,15 @@
+.btn {
+  font: 600 14px var(--font);
+  color: var(--ink);
+  background: var(--btn-bg);
+  border: 1px solid var(--btn-border);
+  border-radius: 22px;
+  min-height: 44px;
+  padding: 0 14px;
+  cursor: pointer;
+}
+
+.btn:focus-visible {
+  outline: 2px solid var(--pink);
+  outline-offset: 2px;
+}
